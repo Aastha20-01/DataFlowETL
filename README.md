@@ -25,12 +25,13 @@ This ETL (Extract, Transform, Load) project automates data processing using **Ap
 ---
 
 ## Project Structure
-DataFlowETL/
-│
-├── dags/ # Airflow DAGs
-├── jobs/ # job files for ETL
-├── DockerFile/ # Docker Compose setup
-├── README.md # Project documentation
+
+- **DataFlowETL/**
+  - **dags/** – Airflow DAGs
+  - **jobs/** – Job files for ETL
+  - **DockerFile/** – Docker & Docker Compose setup
+  - **README.md** – Project documentation
+
 
 ## Setup & Installation
 
